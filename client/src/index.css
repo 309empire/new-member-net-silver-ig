@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: 'Unbounded', sans-serif;
+  --font-body: 'Unbounded', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --background: 0 0% 3.5%;
+  --foreground: 0 0% 100%;
+
+  --card: 0 0% 5%;
+  --card-foreground: 0 0% 100%;
+
+  --popover: 0 0% 3.5%;
+  --popover-foreground: 0 0% 100%;
+
+  --primary: 24.6 95% 53.1%;
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 24 4% 14%;
+  --secondary-foreground: 0 0% 100%;
+
+  --muted: 24 4% 14%;
+  --muted-foreground: 24 5% 65%;
+
+  --accent: 24.6 95% 53.1%;
+  --accent-foreground: 0 0% 100%;
+
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 0 0% 100%;
+
+  --border: 24 4% 16%;
+  --input: 24 4% 16%;
+  --ring: 24.6 95% 53.1%;
+
+  --radius: 7px;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/30 selection:text-primary-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply tracking-tighter uppercase;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-[#0c0c0c] border border-white/5 shadow-2xl;
+  }
+  
+  .glass-button {
+    @apply bg-[#272523] hover:bg-[#322f2c] border border-white/5 transition-all duration-300;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 20px rgba(249, 115, 22, 0.4);
+  }
+
+  .animate-slow-fade {
+    animation: slow-fade 2s ease-in-out infinite alternate;
+  }
+
+  @keyframes slow-fade {
+    from { opacity: 0.4; }
+    to { opacity: 0.8; }
+  }
+}

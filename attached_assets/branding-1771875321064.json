@@ -1,0 +1,113 @@
+{
+  "colorScheme": "dark",
+  "fonts": [
+    {
+      "family": "Unbounded",
+      "role": "heading"
+    }
+  ],
+  "colors": {
+    "primary": "#F97316",
+    "accent": "#F97316",
+    "background": "#090909",
+    "textPrimary": "#FFFFFF",
+    "link": "#824E23"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "Unbounded",
+      "heading": "Unbounded"
+    },
+    "fontStacks": {
+      "heading": [
+        "Unbounded"
+      ],
+      "body": [
+        "Unbounded"
+      ],
+      "paragraph": [
+        "Unbounded"
+      ]
+    },
+    "fontSizes": {
+      "h1": "48.75px",
+      "h2": "29.25px",
+      "body": "19.5px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "7px"
+  },
+  "components": {
+    "buttonPrimary": {
+      "background": "#F97316",
+      "textColor": "#FFFFFF",
+      "borderColor": "#FB923C",
+      "borderRadius": "9.75px",
+      "borderRadiusCorners": {
+        "topLeft": "9.75px",
+        "topRight": "9.75px",
+        "bottomRight": "9.75px",
+        "bottomLeft": "9.75px"
+      },
+      "shadow": "none"
+    },
+    "buttonSecondary": {
+      "background": "#272523",
+      "textColor": "#FFFFFF",
+      "borderColor": "#44403C",
+      "borderRadius": "9999px",
+      "borderRadiusCorners": {
+        "topLeft": "9999px",
+        "topRight": "9999px",
+        "bottomRight": "9999px",
+        "bottomLeft": "9999px"
+      },
+      "shadow": "none"
+    }
+  },
+  "images": {
+    "logo": null,
+    "favicon": "https://fakecrime.bio/favicon.ico",
+    "ogImage": "https://r2.fakecrime.bio/assets/images/discord-embed.webp"
+  },
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": 2,
+      "text": "Get Started",
+      "reasoning": "Button #0 has a vibrant orange background (#F97316) and action-oriented text 'Get Started', making it the primary CTA."
+    },
+    "secondary": {
+      "index": 1,
+      "text": "Join our discord community server!",
+      "reasoning": "Button #2 has a different dark background (#272523) and serves as a secondary action with the text 'Join our discord community server!', fitting the secondary role."
+    },
+    "confidence": 0.95
+  },
+  "personality": {
+    "tone": "modern",
+    "energy": "high",
+    "targetAudience": "digital creators and tech-savvy users"
+  },
+  "designSystem": {
+    "framework": "tailwind",
+    "componentLibrary": ""
+  },
+  "confidence": {
+    "buttons": 0.95,
+    "colors": 0.9,
+    "overall": 0.925
+  },
+  "__llm_metadata": {
+    "logoSelection": {
+      "llmCalled": false,
+      "llmSucceeded": false,
+      "finalSource": "none"
+    },
+    "buttonClassification": {
+      "llmCalled": true,
+      "llmSucceeded": true
+    }
+  }
+}
